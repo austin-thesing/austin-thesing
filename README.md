@@ -29,7 +29,7 @@ I'm building Masri for two-way conversations in English and Egyptian Arabic. You
 - [Agent Skills](https://github.com/designxdevelop/agent-skills) is where I keep the instructions I reuse for code reviews, test audits, and CI setup. [Install the plugin](https://github.com/designxdevelop/agent-skills#plugin).
 - [Quick Web Animations](https://github.com/austin-thesing/quick-web-animations) lets you add CSS animations and GSAP scroll effects to a page with HTML attributes.
 
-At Point, I built the [Marketing CDN](https://github.com/pointdotcom-marketing/marketing-cdn) that serves our scripts, images, and video through Cloudflare Workers and R2. I also built PDC-Scraper so we can redeploy an earlier copy of the marketing site.
+At Point, I built the [Marketing CDN](https://github.com/pointdotcom-marketing/marketing-cdn) that serves our scripts, images, and video through Cloudflare Workers and R2. I also built PDC-Scraper so we can publish a static copy of our entire site, including CMS content, if Webflow goes down.
 
 ## Side projects
 
